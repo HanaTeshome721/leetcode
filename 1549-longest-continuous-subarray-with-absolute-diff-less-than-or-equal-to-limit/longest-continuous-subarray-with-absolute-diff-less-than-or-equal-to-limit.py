@@ -14,7 +14,7 @@ class Solution:
           max_q.append(nums[r])
           min_q.append(nums[r])  
 
-          if max_q[0]-min_q[0]>limit:
+          while max_q[0]-min_q[0]>limit:
              if max_q[0]==nums[l]:
                 max_q.popleft()
              if min_q[0]==nums[l]:
